@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الحزم - لوفينغ هومز</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+</head>
+<body>
+    <div class="controls-bar">
+        <button class="ctrl-btn" onclick="zoomIn()">+</button>
+        <button class="ctrl-btn" onclick="zoomOut()">-</button>
+        <button id="darkModeToggle" class="ctrl-btn" onclick="toggleDarkMode()">🌙</button>
+    </div>
+    <button id="backToTop">↑</button>
+
+    <a href="#content" class="skip-link">تخطي للمحتوى</a>
+    <header>
+        <div class="container header-flex">
+            <a href="index.html" class="logo"><img src="image/Loving Homes.png.png" alt="Logo"><span>لوفينغ هومز</span></a>
+            <nav><div class="menu-toggle">☰</div><ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="about.html">من نحن</a></li>
+                <li><a href="facilities.html">المرافق</a></li>
+                <li><a href="packages.html" class="active">الحزم</a></li>
+                <li><a href="services.html">خدماتنا</a></li>
+                <li><a href="advice.html">نصائح</a></li>
+                <li><a href="booking.html">حجز</a></li>
+                <li><a href="contact.html">اتصل بنا</a></li>
+            </ul></nav>
+        </div>
+    </header>
+
+    <main id="content">
+        <div class="container">
+            <h1 style="text-align: center; margin-bottom: 40px;">حزم الإقامة</h1>
+            <div class="grid-3">
+                <div class="card" style="border: 3px solid var(--primary-color);">
+                    <div class="card-body">
+                        <h3>الحزمة المميزة</h3>
+                        <p style="color: var(--primary-color); font-weight: bold;">الأكثر شعبية</p>
+                        <ul class="facility-list" style="margin-top: 15px;">
+                            <li>المشي 4 مرات / 4 أنشطة يومياً</li>
+                            <li>مساحة عشب خاصة</li>
+                            <li>تحديثات وصور يومية</li>
+                            <li>مكافآت (على النحو المتفق عليه)</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-body">
+                        <h3>الحزمة الكلاسيكية</h3>
+                        <p style="color: #666;">توازن مثالي</p>
+                        <ul class="facility-list" style="margin-top: 15px;">
+                            <li>المشي 3 مرات / 3 أنشطة يومياً</li>
+                            <li>حظيرة لعب داخلية</li>
+                            <li>منطقة للاسترخاء</li>
+                            <li>جلسة حلاقة وتنظيف</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-body">
+                        <h3>حزمة اليوم</h3>
+                        <p style="color: #666;">للزيارات القصيرة</p>
+                        <ul class="facility-list" style="margin-top: 15px;">
+                            <li>المشي مرتين يومياً</li>
+                            <li>منطقة لعب خارجية</li>
+                            <li>مسار الرشاقة</li>
+                            <li>حفر حفرة في الرمل</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 40px; background: var(--white); padding: 20px; border-radius: 10px; box-shadow: var(--shadow);">
+                <h3>حزم مخصصة</h3>
+                <p>للإقامات الطويلة أو الكلاب ذات المتطلبات الإضافية. تواصل معنا لترتيب التفاصيل.</p>
+                <a href="contact.html" class="btn" style="margin-top: 10px;">اتصل بنا</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col"><h3>لوفينغ هومز</h3>                <p>وجهتك الأولى لرعاية الكلاب في هونج كونج. نقدم الحب والرفاهية لضيوفنا الأعزاء.</p>
+</div>
+    <div class="footer-col">
+                <h3>روابط سريعة</h3>
+                <a href="packages.html">الحزم والأسعار</a>
+                <a href="booking.html">طلب حجز</a>
+                <a href="contact.html">اتصل بنا</a>
+            </div>
+            <div class="footer-col">
+                <h3>تابعنا</h3>
+                 <div class="social-icons">
+                    <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://youtube.com" target="_blank"><i class="fab fa-youtube"></i></a>
+                </div>
+                <h3 class="sub-title">تواصل معنا</h3>
+                <p>📍 هونج كونج</p>
+                <p>📞 +852 1234 5678</p>
+                 <p>✉️ info@lovinghomes.hk</p>
+            </div>
+        </div>
+        <div class="container footer-bottom">            <p>&copy; 2026 Loving Homes. جميع الحقوق محفوظة.</p>
+</div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

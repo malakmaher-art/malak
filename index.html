@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوفينغ هومز - الرئيسية</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+</head>
+<body>
+    <!-- أزرار التحكم -->
+    <div class="controls-bar">
+        <button class="ctrl-btn" onclick="zoomIn()" title="تكبير">+</button>
+        <button class="ctrl-btn" onclick="zoomOut()" title="تصغير">-</button>
+        <button id="darkModeToggle" class="ctrl-btn" onclick="toggleDarkMode()" title="وضع ليلي">🌙</button>
+    </div>
+    <button id="backToTop" title="العودة للأعلى">↑</button>
+
+    <a href="#content" class="skip-link">تخطي إلى المحتوى</a>
+    
+    <header>
+        <div class="container header-flex">
+            <a href="index.html" class="logo">
+                <img src="image/Loving Homes.png.png" alt="شعار لوفينغ هومز">
+                <span>لوفينغ هومز</span>
+            </a>
+            <nav>
+                <div class="menu-toggle">☰</div>
+                <ul>
+                    <li><a href="index.html" class="active">الرئيسية</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a href="facilities.html">المرافق</a></li>
+                    <li><a href="packages.html">الحزم</a></li>
+                    <li><a href="services.html">خدماتنا</a></li>
+                    <li><a href="advice.html">نصائح</a></li>
+                    <li><a href="booking.html">حجز</a></li>
+                    <li><a href="contact.html">اتصل بنا</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="content">
+        <div class="container">
+            <section class="hero-section">
+                <div class="hero-content">
+                    <h1>الرعاية المثالية لصديقك المخلص</h1>
+                    <p>فندق كلاب فاخر في هونج كونج يوفر الراحة والأمان على مدار الساعة.</p>
+                    <a href="booking.html" class="btn">احجز الآن</a>
+                </div>
+            </section>
+        </div>
+
+        <div class="container">
+            <h2 style="text-align: center; margin-bottom: 40px; font-size: 2rem;">مرافقنا المميزة</h2>
+            <div class="grid-3">
+                <div class="card">
+                    <img src="image/111111photo.png.png" alt="كلاب تلعب">
+                    <div class="card-body">
+                        <h3>مراعي خارجية آمنة</h3>
+                        <p>مساحات واسعة وخضراء للركض واللعب بحرية تامة تحت المراقبة.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="image/22222photo.png.png" alt="رعاية بيطرية">
+                    <div class="card-body">
+                        <h3>رعاية بيطرية 24/7</h3>
+                        <p>فريق طبي متخصص متاح على مدار الساعة لضمان صحة وسلامة حيوانك الأليف.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="image/photo333.png" alt="غرف فاخرة">
+                    <div class="card-body">
+                        <h3>غرف مكيّفة وفاخرة</h3>
+                        <p>غرف مزودة بتدفئة وتبريد تحت الأرضية وتلفزيون لراحة بال كلبك.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- التذييل المعدل -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h3>لوفينغ هومز</h3>
+                <p>وجهتك الأولى لرعاية الكلاب في هونج كونج. نقدم الحب والرفاهية لضيوفنا الأعزاء.</p>
+            </div>
+            <div class="footer-col">
+                <h3>روابط سريعة</h3>
+                <a href="packages.html">الحزم والأسعار</a>
+                <a href="booking.html">طلب حجز</a>
+                <a href="contact.html">اتصل بنا</a>
+            </div>
+            <div class="footer-col">
+                <h3>تابعنا</h3>
+                <div class="social-icons">
+                    <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://youtube.com" target="_blank"><i class="fab fa-youtube"></i></a>
+                </div>
+                <h3 class="sub-title">تواصل معنا</h3>
+                <p>📍 هونج كونج</p>
+                <p>📞 +852 1234 5678</p>
+                <p>✉️ info@lovinghomes.hk</p>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Loving Homes. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
